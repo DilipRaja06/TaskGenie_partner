@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Sahayak - Your Personal Service Agent",
+  "description": "A comprehensive service app for India offering rides, food, grocery, and a unique personal agent service for custom chores with fare negotiation.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
